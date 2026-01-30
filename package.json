@@ -9,5 +9,11 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^1.1.17",
+    "@langchain/groq": "^1.0.3",
+    "@langchain/langgraph": "^1.1.2",
+    "@langchain/tavily": "^1.2.0"
+  }
 }
